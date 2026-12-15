@@ -1,0 +1,25 @@
+{
+  "name": "apick-biz-keyword-search",
+  "version": "1.0.0",
+  "description": "사업자 키워드 검색 — 상호·업종 키워드와 지역으로 사업자를 검색해 CSV 로 저장합니다. 영업 상태·업종·직원수를 한 표로 봅니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "biz-keyword-search": "bin/biz-keyword-search.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/biz-keyword-search.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "lead",
+    "business"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
